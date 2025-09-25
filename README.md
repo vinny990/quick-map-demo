@@ -3,7 +3,7 @@
 A simple **Leaflet.js + OpenStreetMap** demo that shows a map, centers on your location, and lets you drop markers with a click.
 
 👉 [Leaflet Documentation](https://leafletjs.com/)  
-👉 Works locally — just open `index.html` in your browser.
+👉 [Demo Link](https://vinny990.github.io/quick-map-demo/)
 
 ---
 
